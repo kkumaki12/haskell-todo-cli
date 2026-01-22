@@ -1,0 +1,22 @@
+# Stack build artifacts
+.stack-work/
+*.cabal
+
+# Haskell compilation outputs
+*.hi
+*.o
+*.dyn_hi
+*.dyn_o
+
+# IDE/Editor
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+
+# macOS
+.DS_Store
+
+# Environment
+.env

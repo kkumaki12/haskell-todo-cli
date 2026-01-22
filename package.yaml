@@ -1,0 +1,44 @@
+name:                todo-cli
+version:             0.1.0.0
+github:              "example/todo-cli"
+license:             BSD-3-Clause
+author:              "Author"
+maintainer:          "author@example.com"
+copyright:           "2024 Author"
+
+extra-source-files:
+- README.md
+
+description:         A simple TODO list CLI application in Haskell
+
+dependencies:
+- base >= 4.7 && < 5
+- aeson
+- text
+- bytestring
+- directory
+
+ghc-options:
+- -Wall
+- -Wcompat
+- -Widentities
+- -Wincomplete-record-updates
+- -Wincomplete-uni-patterns
+- -Wmissing-export-lists
+- -Wmissing-home-modules
+- -Wpartial-fields
+- -Wredundant-constraints
+
+library:
+  source-dirs: src
+
+executables:
+  todo-cli:
+    main:                Main.hs
+    source-dirs:         app
+    ghc-options:
+    - -threaded
+    - -rtsopts
+    - -with-rtsopts=-N
+    dependencies:
+    - todo-cli
